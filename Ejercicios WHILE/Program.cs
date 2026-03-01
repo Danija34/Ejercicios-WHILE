@@ -1,14 +1,10 @@
-﻿Console.WriteLine("Se le mostrara cuantos numeros positivos ingreso");
-int numero =-1;
-int cantidadpositivos = 0;
-Console.WriteLine("Ingresa numeros (Ingresar 0 para terminar)");
-while (numero !=0)
+﻿Console.Write("Ingrese un numero para calcular su factorial: ");
+int numero = int.Parse(Console.ReadLine());
+int numerooriginal = numero;
+long factorial = 1;
+while (numero > 1)
 {
-    Console.Write("Numero: ");
-    numero = int.Parse(Console.ReadLine());
-    if (numero > 0)
-    {
-        cantidadpositivos++;
-    }
+    factorial = factorial * numero;
+    numero--;
 }
-Console.WriteLine("Ingresate un total de "+cantidadpositivos+"numeros positivos.");
+Console.WriteLine("El factorial de  " +numerooriginal+ "es: "+factorial);
