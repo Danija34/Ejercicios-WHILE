@@ -1,17 +1,11 @@
-﻿Console.Write("Ingrese un numero (Maximo 10 digitos) : ");
-int numero = int.Parse(Console.ReadLine());
-int numeroabsoluto = Math.Abs(numero);
-int contador = 0;
-if (numeroabsoluto == 0)
+﻿Console.WriteLine("Ingrese numeros para sumar .El programa se detendra cuando el total supere 100 ");
+int suma = 0;
+int numero;
+while(suma <= 100)
 {
-    contador = 1;
+    Console.Write("Actual: " + suma + "Ingresa un numero: ");
+    numero = int.Parse(Console.ReadLine());
+    suma += numero;
 }
-else
-{
-    while(numeroabsoluto > 0)
-    {
-        numeroabsoluto = numeroabsoluto / 10;
-        contador++;
-    }
-}
-Console.WriteLine("El numero tiene " + contador + "digitos.");
+Console.WriteLine("numero !El limite superado");
+Console.WriteLine("El total final es :" + suma);
