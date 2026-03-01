@@ -1,7 +1,9 @@
-﻿Console.WriteLine("Se le mostrara los numeros impares del numero 1 al 20");
+﻿Console.WriteLine("Se le mostrara la suma de los numeros del 1 al 100");
 int i = 1;
-while(i <= 20)
+int suma = 0;
+while (i <= 100)
 {
-    Console.WriteLine(i);
-    i += 2;
+    suma = suma + i;
+    i++;
 }
+    Console.WriteLine("La suma de los numeros del 1 al 100 es :" + suma);
