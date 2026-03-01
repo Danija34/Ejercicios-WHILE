@@ -1,14 +1,8 @@
-﻿Console.WriteLine("Ingrese su contaseña");
-string contrasenacorrecta = "123abc";
-string intento = "";
-Console.WriteLine("---Sistema de Seguridad---");
-while (intento != contrasenacorrecta)
+﻿Console.WriteLine("Se le mostrara los multiplos de 3 menores a 50");
+int i = 3;
+while(i < 50)
 {
-    Console.WriteLine("Ingrese la Contraseña");
-    intento = Console.ReadLine();
-    if (intento != contrasenacorrecta)
-    {
-        Console.WriteLine("Contraseña Incorrecta. Intentelo de nuevo");
-    }
+    Console.WriteLine(i);
+    i += 3;
 }
-Console.WriteLine("!Acceso Concedido! Bienvenido");
+
