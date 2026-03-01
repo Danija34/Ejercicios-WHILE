@@ -1,10 +1,10 @@
-﻿Console.Write("Ingrese un numero para calcular su factorial: ");
-int numero = int.Parse(Console.ReadLine());
-int numerooriginal = numero;
-long factorial = 1;
-while (numero > 1)
+﻿Console.Write("¿Que tabla quiere ver? : ");
+int tabla = int.Parse(Console.ReadLine());
+int i = 1;
+Console.WriteLine("Numero de la tabla" + tabla + ":");
+while(i <= 10)
 {
-    factorial = factorial * numero;
-    numero--;
+    int resultado = tabla * i;
+    Console.WriteLine(tabla + "X" + i + "=" + resultado);
+    i++;
 }
-Console.WriteLine("El factorial de  " +numerooriginal+ "es: "+factorial);
