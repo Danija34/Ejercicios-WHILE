@@ -1,8 +1,7 @@
-﻿Console.WriteLine("Se le mostrara los multiplos de 3 menores a 50");
-int i = 3;
-while(i < 50)
+﻿Console.WriteLine("Se le mostrara una secuencia de 5 en 5 hasta 100");
+int i = 5;
+while(i <= 100)
 {
     Console.WriteLine(i);
-    i += 3;
+    i += 5;
 }
-
